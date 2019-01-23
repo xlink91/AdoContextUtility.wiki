@@ -1,3 +1,8 @@
+### What's this?
+This is just a humble attempt to bring easy usage of Ado.Net store procedure for those who not want to go deep into documentation to do a easy task. If you need a broader connexion control to your database I recommend you to use ADO.Net directly.
+
+***
+
 ### AdoContextUtility Usage Example
 ***
 You have a SQL Store Procedure with name SP_RetrieveData with parameters Param1, Param2 and return information field Field1, Field2 and you declare a class modeling this store procedure as follow:
